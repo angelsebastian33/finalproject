@@ -1,0 +1,5 @@
+<div class="row row-cols-1 row-cols-md-4 g-4" style="padding-top: 20px; padding-left: 20px; padding-right: 20px; background-color:rgb(92, 98, 105);">
+    @for(item of items; track item.id){
+        <app-card [card]="item"></app-card>
+    }
+</div>

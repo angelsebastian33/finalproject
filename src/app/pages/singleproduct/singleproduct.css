@@ -1,0 +1,29 @@
+.figure {
+  background: #ffffff;
+  border-radius: 15px;
+  align-items: center;
+  overflow: hidden;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+  padding: 10px;
+  text-align: center;
+}
+
+.figure-img {
+  border-radius: 10px;
+  max-height: 200px;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+
+.figure-caption {
+  font-weight: 600;
+  font-size: 1rem;
+  color: #333;
+  margin-top: 8px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.figure-caption.text-end {
+  text-align: center !important;
+}
